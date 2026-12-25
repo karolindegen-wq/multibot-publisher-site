@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>multiBot Social Publisher — AI Caption Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">multiBot Social Publisher</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Prepare, Review &amp; Publish Social Content Responsibly</h1>
+      <p>
+        <strong>multiBot Social Publisher (AI Caption Studio)</strong> helps creators and small businesses refine
+        product titles,
+        descriptions, hashtags, and platform-specific captions from their own Google Sheets content calendar, verify
+        factual accuracy
+        against product images, and publish approved posts to authorized TikTok accounts via TikTok's official Content
+        Posting API.
+      </p>
+      <a class="btn" href="privacy.html">Read Privacy Policy</a>
+      <a class="btn btn-outline" href="terms.html">Terms of Service</a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>1. Fact-Preserving Copy Review</h3>
+        <p>Original product titles and descriptions remain locked as the primary source of truth. AI suggestions are
+          stored separately for side-by-side comparison before approval.</p>
+      </div>
+      <div class="card">
+        <h3>2. Visual Verification</h3>
+        <p>Product images are checked against listing text to flag color or attribute discrepancies for human review
+          instead of silently altering product facts.</p>
+      </div>
+      <div class="card">
+        <h3>3. Official TikTok OAuth</h3>
+        <p>Users explicitly authorize their own TikTok account through TikTok Login Kit. Content is published via
+          TikTok's official Direct Post (<code>video.publish</code>) or Inbox Draft (<code>video.upload</code>) APIs.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How It Uses TikTok Permissions</h2>
+      <ul>
+        <li><strong><code>user.info.basic</code>:</strong> Identifies the connected TikTok account inside the studio so
+          the user knows which account will receive posts.</li>
+        <li><strong><code>video.publish</code>:</strong> Publishes approved videos directly to the creator's TikTok
+          profile using the creator's selected privacy setting.</li>
+        <li><strong><code>video.upload</code>:</strong> Sends approved videos to the creator's TikTok Inbox as drafts so
+          the creator can complete final review and publish inside the TikTok app.</li>
+      </ul>
+      <p>We never post without explicit user authorization and approval. Users can revoke access at any time from their
+        TikTok app under <em>Settings and privacy → Security &amp; permissions → Manage app permissions</em>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>
+        Operator: <strong>The Morning Market</strong><br />
+        Support Email: <a href="mailto:[YOUR_SUPPORT_EMAIL]">[YOUR_SUPPORT_EMAIL]</a>
+      </p>
+    </section>
+
+    <footer>
+      <a href="index.html">Home</a> ·
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="terms.html">Terms of Service</a>
+      <p>&copy; 2026 The Morning Market. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+
+</html>

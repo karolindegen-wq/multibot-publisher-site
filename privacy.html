@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — multiBot Social Publisher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">multiBot Social Publisher</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 24, 2026 · Last Updated: December 24, 2026</p>
+
+      <p>
+        This Privacy Policy explains how <strong>multiBot Social Publisher (AI Caption Studio)</strong> ("the App", "we", "our"),
+        operated by <strong>The Morning Market</strong>, collects, uses, stores, and protects information when you connect
+        your TikTok account, Google Sheets content calendar, or Google Drive media files.
+      </p>
+
+      <h2>1. Information We Access</h2>
+      <ul>
+        <li><strong>TikTok Account &amp; OAuth Data:</strong> Your TikTok <code>open_id</code>, granted scopes (<code>user.info.basic</code>, <code>video.publish</code>, <code>video.upload</code>), and OAuth access/refresh tokens obtained solely through TikTok Login Kit.</li>
+        <li><strong>Content You Provide:</strong> Product titles, descriptions, hashtags, long captions, scheduled timestamps, and associated images/videos stored in your authorized Google Sheets / Google Drive or uploaded directly to the App.</li>
+        <li><strong>Publishing Logs:</strong> Post IDs, publish timestamps, chosen privacy mode, and API status codes (e.g., <code>PUBLISH_COMPLETE</code>) for troubleshooting and audit history.</li>
+      </ul>
+
+      <h2>2. How We Use Information</h2>
+      <ul>
+        <li>To authenticate your TikTok account and verify publishing capabilities (such as creator privacy options).</li>
+        <li>To compare your product text with attached product images and generate improved caption drafts (stored separately from your original data).</li>
+        <li>To upload or publish content that you have explicitly saved, approved, and scheduled to your connected TikTok account.</li>
+      </ul>
+      <p>We do <strong>not</strong> sell, rent, or trade your personal data or TikTok account data to third parties, and we do not use your data for advertising profiles.</p>
+
+      <h2>3. Data Storage &amp; Security</h2>
+      <ul>
+        <li>OAuth tokens and API credentials are stored locally in environment configuration files (<code>.env</code>) on the operator's server and are excluded from public source control.</li>
+        <li>Original content, AI-generated drafts, and publishing logs are stored in a local SQLite database accessible only to the authorized operator.</li>
+        <li>All communications with TikTok and Google APIs use encrypted HTTPS connections.</li>
+      </ul>
+
+      <h2>4. Third-Party Services</h2>
+      <p>Depending on your configuration, the App communicates with:</p>
+      <ul>
+        <li><strong>TikTok APIs</strong> (Login Kit &amp; Content Posting API) — governed by <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en" target="_blank" rel="noopener">TikTok's Privacy Policy</a>.</li>
+        <li><strong>Google Sheets &amp; Google Drive APIs</strong> — solely to read/write your authorized content calendar and media files.</li>
+        <li><strong>AI Vision/Text Providers</strong> (Google Gemini or OpenAI, when configured by the operator) — solely to analyze attached images and draft caption improvements.</li>
+      </ul>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>
+        We retain your content records and OAuth tokens only as long as needed to operate your scheduled publishing workflow.
+        You may revoke the App's access at any time in the TikTok app under
+        <em>Settings and privacy → Security &amp; permissions → Manage app permissions</em>.
+        To request deletion of all stored tokens, product records, cached media, and logs, email
+        <a href="mailto:[YOUR_SUPPORT_EMAIL]">[YOUR_SUPPORT_EMAIL]</a> with your TikTok username or <code>open_id</code>.
+        Verified deletion requests are completed within 7 business days.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>The App is intended for adult creators and business operators and is not directed to individuals under 13 (or the applicable minimum age in your jurisdiction).</p>
+
+      <h2>7. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy from time to time and revise the "Last Updated" date above.
+        Questions may be sent to <a href="mailto:[YOUR_SUPPORT_EMAIL]">[YOUR_SUPPORT_EMAIL]</a>.
+      </p>
+    </article>
+
+    <footer>
+      <a href="index.html">Home</a> ·
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="terms.html">Terms of Service</a>
+      <p>&copy; 2026 The Morning Market. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
